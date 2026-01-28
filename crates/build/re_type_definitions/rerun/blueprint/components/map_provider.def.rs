@@ -23,4 +23,7 @@ pub enum MapProvider {
 
     /// Mapbox Light is a light-themed map designed by Mapbox.
     MapboxLight = 5,
+
+    /// Custom tile server (URL configured in viewer settings).
+    Custom = 6,
 }

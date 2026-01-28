@@ -631,6 +631,10 @@ fn generate_component_reflection() -> Result<ComponentReflectionMap, Serializati
                         value: 5,
                         name: "MapboxLight",
                     },
+                    EnumVariantReflection {
+                        value: 6,
+                        name: "Custom",
+                    },
                 ]),
                 own_chunk: false,
                 verify_arrow_array: MapProvider::verify_arrow_array,
